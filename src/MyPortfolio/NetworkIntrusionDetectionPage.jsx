@@ -11,21 +11,18 @@ import {
   Database,
   Server,
   Brain,
-  Cpu,
   Camera,
   Bell,
   Clock,
   Layers,
   Workflow,
   LineChart,
-  Terminal,
   Radio,
   RefreshCw,
   HardDrive,
   Lock,
   Target,
   AlertTriangle,
-  CheckCircle2,
   FileText,
   Code2,
   Zap,
@@ -338,7 +335,7 @@ export default function NetworkIntrusionDetectionPage() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-black/45 backdrop-blur-xl border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-4 flex items-center gap-4">
           <Link
-            to="/"
+            to="/#projects" aria-label="Back to portfolio"
             className="shrink-0 flex items-center gap-2 px-4 py-2 rounded-lg bg-[#21191d] hover:bg-[#2c2026] transition text-sm font-semibold text-[#ded9dd]"
           >
             <ArrowLeft size={17} />
@@ -929,7 +926,7 @@ export default function NetworkIntrusionDetectionPage() {
         <div className={sectionClass}>
           <SectionTitle
             eyebrow="Reliability Engineering"
-            title="Designed for failures, not just successful predictions"
+            title="Handling failures and retries"
             description="The monitoring and alerting layers contain mechanisms for bounded memory, asynchronous processing, persistence and recovery."
           />
 
@@ -1063,7 +1060,7 @@ export default function NetworkIntrusionDetectionPage() {
         <div className={sectionClass}>
           <SectionTitle
             eyebrow="Model Evaluation"
-            title="Performance recorded on the supplied evaluation artifacts"
+            title="How I evaluated the classifier"
             description="The project contains classification reports, confusion matrices and class-level analysis in addition to aggregate metrics."
           />
 
@@ -1078,9 +1075,7 @@ export default function NetworkIntrusionDetectionPage() {
               </h3>
 
               <p className="text-gray-400 text-sm leading-7">
-                The supplied classification report records approximately
-                99.89% overall test accuracy, represented on the CV as
-                approximately 99.9%.
+                The model classified 99.89% of the examples correctly on the project’s CICIDS2017 test split.
               </p>
             </GlassCard>
 
@@ -1138,15 +1133,13 @@ export default function NetworkIntrusionDetectionPage() {
 
               <div>
                 <h3 className="text-xl font-bold mb-3">
-                  Evidence timing
+                  Scope of the results
                 </h3>
 
                 <p className="text-gray-400 text-sm md:text-base leading-7">
-                  These model-performance figures come from the supplied
-                  recorded evaluation artifacts. They are presented as the
-                  project's measured model results, not as a claim that the
-                  model was freshly retrained during the latest portfolio
-                  update.
+                  These scores describe one offline test split. Network traffic changes
+                  over time, so I would evaluate the model on data from a different
+                  time period before using its predictions in a live setting.
                 </p>
               </div>
             </div>
@@ -1160,7 +1153,7 @@ export default function NetworkIntrusionDetectionPage() {
           <SectionTitle
             eyebrow="Engineering Detail"
             title="Security system engineering beyond the classifier"
-            description="The interesting part of the project is the surrounding production-style infrastructure."
+            description="The monitoring service manages the model, event history and notification delivery."
           />
 
           <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6">

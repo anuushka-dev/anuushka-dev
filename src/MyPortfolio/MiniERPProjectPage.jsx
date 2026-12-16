@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
@@ -38,7 +37,7 @@ const PROJECT_LINKS = {
 function GlassCard({ children, className = "" }) {
   return (
     <div
-      className={`bg-white/[0.06] backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl ${className}`}
+      className={`min-w-0 bg-white/[0.06] backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl ${className}`}
     >
       {children}
     </div>
@@ -91,7 +90,7 @@ function MetricCard({ icon, value, label, description }) {
 
 function CodeFlow({ children }) {
   return (
-    <pre className="overflow-x-auto rounded-xl bg-black/35 border border-white/10 p-5 text-sm md:text-base text-gray-200 leading-7">
+    <pre className="whitespace-pre-wrap [overflow-wrap:anywhere] overflow-x-auto rounded-xl bg-black/35 border border-white/10 p-5 text-sm md:text-base text-gray-200 leading-7">
       <code>{children}</code>
     </pre>
   );
@@ -165,7 +164,7 @@ export default function MiniERPProjectPage() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-black/45 backdrop-blur-xl border-b border-white/10">
         <div className={`${sectionClass} py-4 flex items-center gap-4`}>
           <Link
-            to="/"
+            to="/#projects" aria-label="Back to portfolio"
             className="shrink-0 flex items-center gap-2 px-4 py-2 rounded-lg bg-white/5 hover:bg-white/10 transition text-sm font-semibold text-gray-200"
           >
             <ArrowLeft size={17} />
@@ -204,7 +203,7 @@ export default function MiniERPProjectPage() {
             </a>
 
             <a
-              href={PROJECT_LINKS.github}
+              aria-label="View Mini-ERP CRM code" href={PROJECT_LINKS.github}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-4 py-2.5 rounded-lg bg-cyan-500/15 border border-cyan-300/20 hover:bg-cyan-500/25 text-sm font-semibold transition"
@@ -249,7 +248,7 @@ export default function MiniERPProjectPage() {
                   className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-cyan-500 text-slate-950 font-bold hover:bg-cyan-300 transition"
                 >
                   <ExternalLink size={18} />
-                  Live Application
+                  View frontend
                 </a>
 
                 <a
@@ -263,7 +262,7 @@ export default function MiniERPProjectPage() {
                 </a>
 
                 <a
-                  href={PROJECT_LINKS.github}
+                  aria-label="View Mini-ERP CRM code" href={PROJECT_LINKS.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-white/10 bg-white/[0.04] hover:bg-white/[0.08] text-gray-100 font-semibold transition"
@@ -692,7 +691,7 @@ Build frontend`}</CodeFlow>
             ].map(([title, endpoints]) => (
               <GlassCard key={title} className="p-6">
                 <h3 className="text-white text-xl font-bold">{title}</h3>
-                <pre className="mt-4 whitespace-pre-wrap text-sm text-gray-300 leading-7">
+                <pre className="mt-4 [overflow-wrap:anywhere] whitespace-pre-wrap text-sm text-gray-300 leading-7">
                   {endpoints}
                 </pre>
               </GlassCard>
@@ -755,7 +754,7 @@ Build frontend`}</CodeFlow>
           <SectionTitle
             eyebrow="Demo"
             title="The flow to see first"
-            description="The strongest demonstration is the path from authenticated sales activity to a consistent inventory state."
+            description="Follow a delivery from a draft sales challan through stock deduction and PDF export."
           />
 
           <GlassCard className="p-6 md:p-8">
@@ -813,7 +812,7 @@ Build frontend`}</CodeFlow>
 
             <p className="max-w-2xl mx-auto text-gray-400 leading-7 mt-4">
               Read the architecture and setup documentation, inspect the source,
-              and use the live application to follow the complete business flow.
+              and run the full workflow locally with Docker Compose.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 mt-7">
@@ -828,7 +827,7 @@ Build frontend`}</CodeFlow>
               </a>
 
               <a
-                href={PROJECT_LINKS.github}
+                aria-label="View Mini-ERP CRM code" href={PROJECT_LINKS.github}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-white/10 bg-white/[0.04] hover:bg-white/[0.08] text-white font-semibold transition"

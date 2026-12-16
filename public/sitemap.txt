@@ -2,3 +2,5 @@ https://anushkadev.vercel.app
 https://anushkadev.vercel.app/deepfake
 https://anushkadev.vercel.app/sign-language
 https://anushkadev.vercel.app/route-optimizer
+https://anushkadev.vercel.app/network-intrusion-detection
+https://anushkadev.vercel.app/mini-erp-crm

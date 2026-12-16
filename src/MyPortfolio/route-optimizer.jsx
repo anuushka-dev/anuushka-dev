@@ -14,12 +14,10 @@ import {
   Workflow,
   BarChart3,
   Cpu,
-  Clock,
   Layers,
   GitBranch,
   Truck,
   Users,
-  Zap,
   RefreshCw,
   AlertTriangle,
   CheckCircle2,
@@ -27,12 +25,10 @@ import {
   Code2,
   Container,
   Gauge,
-  HardDrive,
   Search,
   GitMerge,
   Terminal,
   Boxes,
-  Eye,
   Timer,
 } from "lucide-react";
 
@@ -359,7 +355,7 @@ export default function CityRoutePage() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-black/45 backdrop-blur-xl border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-4 flex items-center gap-4">
           <Link
-            to="/"
+            to="/#projects" aria-label="Back to portfolio"
             className="shrink-0 flex items-center gap-2 px-4 py-2 rounded-lg bg-[#141c2d] hover:bg-[#1c263b] transition text-sm font-semibold text-[#d9dfef]"
           >
             <ArrowLeft size={17} />
@@ -395,7 +391,7 @@ export default function CityRoutePage() {
           </div>
 
           <a
-            href="https://github.com/anuushka-dev/CityRoute"
+            href="https://github.com/anuushka-dev/CityRoute-V3"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 px-4 md:px-5 py-2.5 rounded-lg text-sm font-semibold shadow-lg shadow-blue-950/20 transition"
@@ -428,10 +424,9 @@ export default function CityRoutePage() {
               </h1>
 
               <p className="mt-7 text-xl text-gray-300 leading-8 max-w-3xl">
-                A production-oriented routing and dispatch platform built
-                around real OpenStreetMap road data, shortest-path algorithms,
-                vehicle-routing optimization, driver assignment, caching,
-                resilience and operational observability.
+                I built CityRoute to plan deliveries across Kanpur. It finds paths
+                along real streets, orders the stops and assigns routes to drivers.
+                A React dashboard shows each route and the time the API took to compute it.
               </p>
 
               <div className="flex flex-wrap gap-3 mt-8">
@@ -1093,7 +1088,7 @@ export default function CityRoutePage() {
           <SectionTitle
             eyebrow="Reliability Engineering"
             title="Failure handling is part of the architecture"
-            description="The supplied project contains dedicated infrastructure and tests for cache failure, overload, timeouts, lifecycle events and dependency problems."
+            description="I tested how the API behaves when Redis goes offline, requests time out or too many jobs arrive at once."
           />
 
           <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
@@ -1153,7 +1148,7 @@ export default function CityRoutePage() {
           <SectionTitle
             eyebrow="Validation"
             title="Algorithms and services tested separately and together"
-            description="The supplied test suite contains dedicated unit, integration and resilience coverage across the routing stack."
+            description="I used reference algorithms, API tests and repeatable load experiments to check the service."
           />
 
           <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
@@ -1293,19 +1288,15 @@ export default function CityRoutePage() {
 
                 <div>
                   <h3 className="text-xl font-bold mb-3">
-                    Test-suite evidence note
+                    Checking A* against Dijkstra
                   </h3>
 
                   <p className="text-gray-400 text-sm md:text-base leading-7">
-                    The current supplied source snapshot contains a substantial
-                    routing, optimization, caching, middleware and resilience
-                    test suite. The portfolio does not rely on the
-                    <span className="text-yellow-200 font-semibold">
-                      {" "}610-test
-                    </span>
-                    {" "}figure as a fresh benchmark here because the supplied
-                    snapshot exposes 576 explicit test functions; the 610
-                    figure therefore remains an earlier recorded project claim.
+                    I compared route distances on the Kanpur Central graph. A* and
+                    Dijkstra agreed within one millimeter on all 500 sampled routes.{" "}
+                    <a className="text-cyan-200 underline" href="https://github.com/anuushka-dev/CityRoute-V3/blob/main/benchmarks/phase3_docker_results/phase3_astar_correctness_probe.json">
+                      Read the benchmark results
+                    </a>
                   </p>
                 </div>
               </div>
@@ -1508,7 +1499,7 @@ export default function CityRoutePage() {
               </div>
 
               <a
-                href="https://github.com/anuushka-dev/CityRoute"
+                href="https://github.com/anuushka-dev/CityRoute-V3"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 transition font-semibold whitespace-nowrap"
@@ -1568,7 +1559,7 @@ export default function CityRoutePage() {
 
             <div className="flex flex-wrap justify-center gap-4 mt-12">
               <a
-                href="https://github.com/anuushka-dev/CityRoute"
+                href="https://github.com/anuushka-dev/CityRoute-V3"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 px-7 py-3.5 rounded-xl font-semibold transition shadow-lg shadow-blue-950/20"
@@ -1578,7 +1569,7 @@ export default function CityRoutePage() {
               </a>
 
               <Link
-                to="/"
+                to="/#projects" aria-label="Back to portfolio"
                 className="inline-flex items-center gap-3 border border-white/15 bg-white/[0.04] hover:bg-white/[0.08] px-7 py-3.5 rounded-xl font-semibold transition"
               >
                 <ArrowLeft size={20} />

@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
@@ -240,7 +239,7 @@ export default function SignLanguageTranslatorPage() {
     },
     {
       title: "Curriculum-Style Training",
-      text: "The supplied training pipeline progresses through staged class groups before training across the complete class set.",
+      text: "The training pipeline progresses through staged class groups before training across the complete class set.",
     },
     {
       title: "Auxiliary Supervision",
@@ -265,7 +264,7 @@ export default function SignLanguageTranslatorPage() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-black/45 backdrop-blur-xl border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-4 flex items-center gap-4">
           <Link
-            to="/"
+            to="/#projects" aria-label="Back to portfolio"
             className="shrink-0 flex items-center gap-2 px-4 py-2 rounded-lg bg-[#1b1d2b] hover:bg-[#272a3d] transition text-sm font-semibold text-[#d8daea]"
           >
             <ArrowLeft size={17} />
@@ -299,7 +298,7 @@ export default function SignLanguageTranslatorPage() {
           </div>
 
           <a
-            href="https://github.com/anuushka-dev/Sign-Language-translator"
+            href="https://github.com/anuushka-dev/Sign-Language-Translator"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 bg-purple-600 hover:bg-purple-700 px-4 md:px-5 py-2.5 rounded-lg text-sm font-semibold shadow-lg shadow-purple-900/20 transition"
@@ -737,7 +736,7 @@ export default function SignLanguageTranslatorPage() {
             </div>
 
             <p className="text-gray-300 leading-7 text-sm md:text-base">
-              The supplied training pipeline combines the primary sign
+              The training pipeline combines the primary sign
               classification objective with auxiliary group-level and
               finger-structure supervision. This gives the model additional
               structure beyond the final class label while training the
@@ -811,18 +810,13 @@ export default function SignLanguageTranslatorPage() {
 
               <div>
                 <h3 className="text-xl font-bold mb-3">
-                  Evidence note
+                  What the results cover
                 </h3>
 
                 <p className="text-gray-400 text-sm md:text-base leading-7">
-                  The supplied evaluation package contains a checkpoint named
-                  <span className="text-gray-200 font-mono mx-1">
-                    epoch10_acc0.9677.pth
-                  </span>
-                  and detailed per-class evaluation artifacts. The checkpoint
-                  filename alone is not treated here as a final validated
-                  headline accuracy, so no unsupported overall accuracy claim
-                  is displayed.
+                  The evaluation measures recognition of individual signs. Translating
+                  continuous signing would also require understanding movement,
+                  facial expressions and the order of signs in context.
                 </p>
               </div>
             </div>
@@ -1106,7 +1100,7 @@ export default function SignLanguageTranslatorPage() {
               </div>
 
               <a
-                href="https://github.com/anuushka-dev/Sign-Language-translator"
+                href="https://github.com/anuushka-dev/Sign-Language-Translator"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-purple-600 hover:bg-purple-700 transition font-semibold whitespace-nowrap"
@@ -1165,7 +1159,7 @@ export default function SignLanguageTranslatorPage() {
 
             <div className="mt-12">
               <a
-                href="https://github.com/anuushka-dev/Sign-Language-translator"
+                href="https://github.com/anuushka-dev/Sign-Language-Translator"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-500 hover:to-blue-500 px-7 py-3.5 rounded-xl font-semibold transition shadow-lg shadow-purple-900/20"
