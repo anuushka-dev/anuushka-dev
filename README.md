@@ -6,6 +6,8 @@ Computer science student specializing in AI and machine learning, with a focus o
 
 [Portfolio](https://anushkadev.vercel.app/) · [Résumé (PDF)](https://anushkadev.vercel.app/Anushka_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/anushka-s-ba1060428/) · [Email](mailto:anuushka27@gmail.com)
 
+[Run my projects in GitHub Codespaces](https://github.com/anuushka-dev/anuushka-dev/blob/main/CODESPACES.md) · [Open the portfolio workspace](https://codespaces.new/anuushka-dev/anuushka-dev)
+
 ## Selected engineering projects
 
 | Project | Engineering focus | Evidence |
