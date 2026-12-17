@@ -54,7 +54,8 @@ def check(name, folder, revision, port, path, log):
                 ["git", *args],
                 cwd=folder,
                 check=True,
-                timeout=120,
+                # Allow a slow download while keeping local Git operations short.
+                timeout=900 if args[0] == "fetch" else 120,
                 stdout=log,
                 stderr=subprocess.STDOUT,
             )

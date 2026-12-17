@@ -4,9 +4,13 @@ Use one codespace to check the public projects in sequence, or open an individua
 
 ## Check all 15 projects in one workspace
 
-1. [Open the portfolio workspace](https://codespaces.new/anuushka-dev/anuushka-dev), choose **main** and select **Create codespace**.
-2. Wait for setup to finish. Open **Terminal → New Terminal** in the browser editor.
-3. Run the command below from the repository root. Leave ports 5000, 5173, 5432, 8010 and 8501 free.
+1. [Open the portfolio workspace](https://codespaces.new/anuushka-dev/anuushka-dev) and choose **main**.
+2. Under **Dev container configuration**, choose **Run all 15 project checks** (`.devcontainer/check-all/devcontainer.json`) and select **Create codespace**.
+3. Setup starts the checks automatically. Open `codespaces-checks.log` in the repository root to see progress. When the last line says `15/15 startup checks passed.`, all projects have started successfully. If a check fails, look for `FAIL` and the preceding error.
+
+This option runs on creation and rebuild. Reopening a stopped codespace keeps the previous log. The log stays in your workspace and Git ignores it.
+
+**Run manually** in an existing workspace or with the default portfolio configuration. Open **Terminal → New Terminal** and run the command below from the repository root. Leave ports 5000, 5173, 5432, 8010 and 8501 free.
 
 ```sh
 python3 scripts/check_projects.py

@@ -1,0 +1,22 @@
+{
+  "name": "Run all 15 project checks",
+  "build": {
+    "dockerfile": "../Dockerfile"
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "24"
+    },
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "otherPortsAttributes": {
+    "onAutoForward": "ignore"
+  },
+  "postCreateCommand": "bash .devcontainer/check-all/run.sh",
+  "postStartCommand": "bash .devcontainer/start-redis.sh",
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["CODESPACES.md"]
+    }
+  }
+}
