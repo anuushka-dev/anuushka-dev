@@ -1,6 +1,7 @@
 """Start each public project separately in this Codespace and check its first response."""
 
 import os
+import secrets
 import signal
 import socket
 import subprocess
@@ -75,7 +76,8 @@ def check(name, folder, revision, port, path, log):
     ):
         env.pop(key, None)
     if name == "mini-erp-crm":
-        env["COMPOSE_PROJECT_NAME"] = "check-" + folder.name.lower()
+        # A temporary directory can end in "_", which breaks Compose image tags.
+        env["COMPOSE_PROJECT_NAME"] = "check-" + secrets.token_hex(8)
     with subprocess.Popen(
         ["bash", ".devcontainer/run.sh"],
         cwd=folder,
